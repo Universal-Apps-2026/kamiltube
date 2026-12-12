@@ -1,0 +1,8 @@
+{
+  "id": "com.kamil.kamiltube",
+  "version": "1.0.0",
+  "type": "web",
+  "main": "index.html",
+  "title": "KamilTube",
+  "icon": "icon.png"
+}
