@@ -11,6 +11,7 @@ jobs:
         with:
           node-version: 18
       - run: npm install -g @webosose/ares-cli
+      - run: python3 -c "from PIL import Image; img=Image.new('RGB',(80,80),(255,0,0)); img.save('icon.png')"
       - run: ares-package .
       - uses: actions/upload-artifact@v4
         with:
